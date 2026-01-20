@@ -1,0 +1,15 @@
+[project]
+name = "npb-scraper"
+version = "0.1.0"
+description = "NPB player data scraper for マイベストナイン"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "pandas>=2.1.0",
+    "psycopg2-binary>=2.9.9",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
